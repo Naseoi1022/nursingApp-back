@@ -1,0 +1,10 @@
+package com.example.springbootapp.user.repository;
+
+import com.example.springbootapp.user.entity.Patient;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface PatientRepository extends JpaRepository<Patient, Long> {
+    List<Patient> findByGuardianId(Long guardianId);
+}
